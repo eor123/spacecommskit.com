@@ -556,3 +556,37 @@ footer {
 .product-card .more { color:var(--cyan);font-size:13px;font-weight:600; }
 .compare-table td:nth-child(2) { color: var(--text-head); font-weight:500; }
 @media (max-width: 900px) { .nav-links { display:none; } }
+
+/* ── Brand marks (logo, sticker, mission patch) ────────────── */
+.nav-mark { height: 26px; width: auto; display: block; flex: none; }
+/* keep "SpaceComms" + "Kit" as one word next to the mark */
+.nav-logo > span:first-of-type:not(.logo-tag) { margin-left: -10px; }
+.brand-split {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 64px; align-items: center;
+}
+.brand-art { width: 100%; max-width: 340px; margin: 0 auto; }
+.brand-art-sm { width: 100%; max-width: 150px; margin: 0 auto; }
+.brand-legend { list-style: none; margin: 0 0 24px; display: grid; gap: 10px; }
+.brand-legend li { font-size: 15px; line-height: 1.6; }
+.brand-legend strong { color: var(--text-head); }
+.brand-strip {
+  display: grid; grid-template-columns: 150px minmax(0, 1fr) 150px;
+  gap: 40px; align-items: center;
+}
+.brand-strip h3 { font-size: 22px; color: var(--text-head); margin-bottom: 8px; }
+.brand-strip p { font-size: 15px; color: var(--text-muted); max-width: 560px; }
+@media (max-width: 768px) {
+  .brand-split, .brand-strip { grid-template-columns: 1fr; gap: 28px; text-align: center; }
+  .brand-strip p { margin: 0 auto; }
+  .brand-legend { text-align: left; }
+}
+/* Room for the logo mark in crowded navs (docs pages have 10 links) */
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1360px) { .nav-links a { padding: 6px 8px; } }
+@media (max-width: 1200px) { .nav-logo .logo-tag { display: none; } }
+.nav-logo { flex: none; }
+/* Docs nav (10 links): show the SCK mark alone on mid-size screens */
+@media (max-width: 1200px) {
+  .nav:has(.nav-links > li:nth-child(10)) .nav-logo { font-size: 0; gap: 0; }
+}
