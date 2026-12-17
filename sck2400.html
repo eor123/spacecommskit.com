@@ -16,7 +16,7 @@
   "description": "2.4GHz CCSDS radio board with AES-128-CCM encryption, OAD over-air firmware updates, and Raspberry Pi Pico payload bridge. Same form and fit as the SCK-915, with onboard power supply and conditioning and headers for power, UART, SPI and I2C. Also available as the SCK-2400-M solder-down module. Hand-assembled in Tennessee.",
   "brand": { "@type": "Brand", "name": "SpaceCommsKit" },
   "offers": [
-    { "@type": "Offer", "name": "SCK-2400 Kit", "price": "TBD", "priceCurrency": "USD", "eligibleRegion": "US" },
+    { "@type": "Offer", "name": "SCK-2400 Single Board Kit", "price": "500", "priceCurrency": "USD", "eligibleRegion": "US", "availability": "https://schema.org/PreOrder", "url": "https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" },
     { "@type": "Offer", "name": "SCK-2400-M Module", "price": "TBD", "priceCurrency": "USD", "eligibleRegion": "US" }
   ]
 }
@@ -60,6 +60,7 @@
         <li><a href="hv-lab.html">High Voltage Lab</a></li>
         <li><a href="hv-001.html">HV-001 Marx Generator</a></li>
       </ul></li>
+    <li><a href="support.html" class="nav-support">♥ Support</a></li>
     <li><a href="https://spacecommskit.myshopify.com" target="_blank" class="nav-cta">Buy a Kit</a></li>
   </ul>
 </nav>
@@ -71,7 +72,7 @@
     <h1 class="hero-title">SCK-2400<br><span>CCSDS · Encrypted · OAD · CC2652P · +20 dBm TX</span></h1>
     <p class="hero-sub">The next generation SpaceCommsKit board — AES-128-CCM encrypted 2.4GHz RF, CCSDS Space Packet Protocol, over-air firmware updates in about 90 seconds, and a drop-in upgrade path from SCK-915. Same form and fit as the SCK-915, with onboard power supply and conditioning and headers for power, UART, SPI and I2C. Built for development, ready to fly on HAB and LEO missions.</p>
     <div class="flex gap-16">
-      <a href="#buy" class="btn btn-primary">Get Notified →</a>
+      <a href="https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" target="_blank" rel="noopener" class="btn btn-primary">Pre-order · from $500 →</a>
       <a href="documentation.html" class="btn btn-outline">Read the Docs</a>
     </div>
   </div>
@@ -244,7 +245,7 @@
       <div style="background:var(--surface);border-radius:var(--radius-lg);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;margin-bottom:12px;">
         <img loading="lazy" decoding="async" src="images/placeholders/sck-2400.svg" alt="SCK-2400 kit — photo coming soon" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius);">
       </div>
-      <p class="text-muted text-center mt-16">SCK-2400 Kit — two boards, stands, antennas, cables (contents TBD at launch)</p>
+      <p class="text-muted text-center mt-16">SCK-2400 kits: Single Board, Ground Station and Explorer Dev Kit (see <a href="#buy">pre-order</a> for contents)</p>
     </div>
     <div>
       <div style="background:var(--surface);border-radius:var(--radius-lg);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;margin-bottom:12px;">
@@ -283,55 +284,95 @@
 </div>
 </div>
 
-<!-- Notify / Buy -->
+<!-- Pre-order -->
 <div class="section-panel" id="buy">
 <div class="section">
-  <span class="eyebrow eyebrow-dark">Availability</span>
-  <h2 class="section-title">SCK-2400 — Coming Soon</h2>
-  <p class="section-lead">The SCK-2400 firmware is in active bringup on SCK-2400 hardware — encrypted RF, OAD, GPS, and safe mode are all verified working. Production PCB design is in progress. Sign up to be notified when kits are available.</p>
+  <span class="eyebrow eyebrow-dark">Pre-orders Open · Ships February 2027</span>
+  <h2 class="section-title">Pre-order the SCK-2400</h2>
+  <p class="section-lead">Firmware bring-up is complete: encrypted RF, OAD, GPS and safe mode are verified on hardware. The first production run is just <strong>8 boards</strong>, shipping February 2027. You're charged when you order, and you can cancel for a full refund any time before your board ships. Every kit ships in a SpaceCommsKit box with an embroidered mission patch.</p>
 
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;margin:40px 0;">
-
-    <div class="card" style="text-align:center;">
-      <div style="font-size:36px;margin-bottom:12px;">🛠️</div>
-      <h3 style="margin-bottom:8px;">SCK-2400 Kit</h3>
-      <p style="color:var(--text-muted);font-size:14px;margin-bottom:16px;">Two boards · SCK-915 form factor · Onboard power · Headers · Drop-in for existing stands and SCK-PBL-1 · Encrypted RF · OAD · Pico bridge</p>
-      <div style="font-size:22px;font-weight:700;color:var(--cyan);margin-bottom:4px;">Pricing TBD</div>
-      <p style="color:var(--text-muted);font-size:12px;margin-bottom:0;">Sign up below to be notified at launch</p>
+  <div class="kit-grid">
+    <div class="kit-card">
+      <div class="kit-card-body">
+        <div class="kit-card-name">Entry · SCK-2400</div>
+        <div class="kit-card-title">Single Board</div>
+        <div class="kit-card-price">$500 <span>USD</span></div>
+        <p class="kit-card-desc">One SCK-2400 radio board, provisioned and bench-tested, ready to integrate into your project.</p>
+        <ul class="kit-includes">
+          <li>SCK-2400 radio board (CC2652P · 2.4 GHz · +20 dBm)</li>
+          <li>2.4 GHz SMA antenna</li>
+          <li>10-pin programming cable</li>
+          <li>Bootloader flashed · keys loaded · HWID assigned</li>
+          <li>SCK-2400 User Guide + Developer Guide</li>
+        </ul>
+        <a href="https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;justify-content:center;">Pre-order →</a>
+      </div>
     </div>
-
-    <div class="card" style="text-align:center;">
-      <div style="font-size:36px;margin-bottom:12px;">🛰️</div>
-      <h3 style="margin-bottom:8px;"><a href="sck2400m.html">SCK-2400-M Module</a></h3>
-      <p style="color:var(--text-muted);font-size:14px;margin-bottom:16px;">Same RF path · 3.3 V in · 34 edge pins: UART0/1, SPI, I2C, cJTAG, GPIO · U.FL · Solder onto your own board</p>
-      <div style="font-size:22px;font-weight:700;color:var(--cyan);margin-bottom:4px;">Pricing TBD</div>
-      <p style="color:var(--text-muted);font-size:12px;margin-bottom:0;">Sign up below to be notified at launch</p>
+    <div class="kit-card featured">
+      <div class="kit-card-badge">Most Popular</div>
+      <div class="kit-card-body">
+        <div class="kit-card-name">Standard · SCK-2400</div>
+        <div class="kit-card-title">Ground Station</div>
+        <div class="kit-card-price">$750 <span>USD</span></div>
+        <p class="kit-card-desc">A complete ground station setup with stand and power, ready to start operating.</p>
+        <ul class="kit-includes">
+          <li>SCK-2400 radio board + 2.4 GHz SMA antenna</li>
+          <li>Custom 3D printed board stand</li>
+          <li>Inline power switch + 5 V 3 A power adapter</li>
+          <li>10-pin programming cable</li>
+          <li>Bootloader flashed · keys loaded · HWID assigned</li>
+          <li>SCK-2400 User Guide + Developer Guide</li>
+        </ul>
+        <a href="https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;justify-content:center;">Pre-order →</a>
+      </div>
     </div>
-
+    <div class="kit-card">
+      <div class="kit-card-body">
+        <div class="kit-card-name">Professional · SCK-2400</div>
+        <div class="kit-card-title">Explorer Dev Kit</div>
+        <div class="kit-card-price">$1,500 <span>USD</span></div>
+        <p class="kit-card-desc">The complete two-radio system: ground station plus remote radio, configured for link testing, payload work and firmware development.</p>
+        <ul class="kit-includes">
+          <li>2× SCK-2400 radio boards</li>
+          <li>2× 2.4 GHz SMA antennas + 2× stands</li>
+          <li>2× 5 V 3 A power adapters</li>
+          <li>Programming cable · both boards provisioned</li>
+          <li>Ground station software (Windows)</li>
+          <li>SCK-2400 User Guide + Developer Guide</li>
+        </ul>
+        <a href="https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;justify-content:center;">Pre-order →</a>
+      </div>
+    </div>
   </div>
 
-  <form style="display:flex;gap:10px;max-width:440px;margin:0 auto 40px;"
-        action="https://formspree.io/f/xwvwzvaj" method="POST">
-    <input type="email" name="email" placeholder="your@email.com" required
-      style="flex:1;padding:12px 16px;border-radius:var(--radius);
-             border:1.5px solid var(--border);background:var(--surface);
-             color:#fff;font-size:14px;font-family:var(--font-body);">
-    <input type="hidden" name="form-type" value="sck2400-notify">
-    <button type="submit" class="btn" style="background:var(--cyan);color:var(--void);font-weight:700;">
-      Notify Me
-    </button>
-  </form>
+  <div class="notice notice-info" style="max-width:860px;margin:32px auto 0;">
+    <div class="notice-icon">🔑</div>
+    <div>
+      <strong>Keys and programming</strong>
+      <p>Boards ship with lab placeholder AES keys unless you send your own keys and APID. After ordering, email <a href="mailto:eortner@spacecommskit.com">eortner@spacecommskit.com</a> and we'll arrange a secure way to send them. Never put keys in order notes. To reprogram, you supply a TI LP-MSPM0C1104 LaunchPad (about $6) as the XDS110 programmer.</p>
+    </div>
+  </div>
 
-  <div style="max-width:700px;margin:0 auto;text-align:center;">
+  <div class="card" style="max-width:860px;margin:32px auto 0;display:flex;gap:24px;align-items:center;flex-wrap:wrap;">
+    <div style="flex:1;min-width:240px;">
+      <h3 style="margin-bottom:6px;">SCK-2400-M Module</h3>
+      <p class="text-muted" style="margin:0;font-size:14px;">The same RF path as a solder-down module is still in development. Join the list to hear when it's ready.</p>
+    </div>
+    <form style="display:flex;gap:10px;flex:1;min-width:260px;" action="https://formspree.io/f/xwvwzvaj" method="POST">
+      <input type="email" name="email" placeholder="your@email.com" required
+        style="flex:1;padding:12px 16px;border-radius:var(--radius);border:1.5px solid var(--border-lt);background:#fff;color:var(--text-body);font-size:14px;font-family:var(--font-body);">
+      <input type="hidden" name="form-type" value="sck2400m-notify">
+      <button type="submit" class="btn btn-primary">Notify Me</button>
+    </form>
+  </div>
+
+  <div style="max-width:700px;margin:32px auto 0;text-align:center;">
     <p class="text-muted" style="margin-bottom:12px;">
-      Questions before ordering?
-      <a href="mailto:info@spacecommskit.com">info@spacecommskit.com</a>
-      &nbsp;·&nbsp;
-      Volume or university pricing available on request.
+      Questions before ordering? <a href="mailto:info@spacecommskit.com">info@spacecommskit.com</a>
+      &nbsp;·&nbsp; Volume or university pricing available on request.
+      &nbsp;·&nbsp; Not ready to buy? <a href="support.html">Support the project</a> another way.
     </p>
-    <p class="text-muted" style="font-size:12px;">
-      Ships to United States only. Boards are hand-assembled in Tennessee, USA.
-    </p>
+    <p class="text-muted" style="font-size:12px;">Ships to United States only. Boards are hand-assembled in Tennessee, USA.</p>
   </div>
 </div>
 </div>
@@ -406,7 +447,7 @@
       <a href="kit.html">SCK-915</a>
       <a href="sck2400.html">SCK-2400</a>
       <a href="sck2400m.html">SCK-2400-M</a>
-      <a href="#buy">Get Notified</a>
+      <a href="#buy">Pre-order SCK-2400</a>
     </div>
     <div class="footer-col">
       <h4>Resources</h4>
@@ -416,7 +457,12 @@
       <a href="https://github.com/eor123/spacecommskit" target="_blank">GitHub</a>
     </div>
     <div class="footer-col">
-      <h4>Contact</h4>
+      <h4>Community</h4>
+      <a href="support.html">Support SpaceCommsKit</a>
+      <a href="https://patreon.com/spacecommskit" target="_blank" rel="noopener">Patreon</a>
+      <a href="https://youtube.com/@spacecommskit" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://spacecommskit.myshopify.com/products/sck-2400-2-4-ghz-radio-pre-order" target="_blank" rel="noopener">Pre-order SCK-2400</a>
+      <h4 style="margin-top:20px;">Contact</h4>
       <a href="mailto:info@spacecommskit.com">info@spacecommskit.com</a>
       <a href="mailto:support@spacecommskit.com">support@spacecommskit.com</a>
     </div>
