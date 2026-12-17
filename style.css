@@ -619,3 +619,6 @@ footer {
 @media (max-width: 1300px) {
   .nav:has(.nav-links > li:nth-child(11)) .nav-logo { font-size: 0; gap: 0; }
 }
+.give-grid > .give-card:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+@media (max-width: 900px) { .give-grid > .give-card:last-child:nth-child(3n+1) { grid-column: auto; } .give-grid > .give-card:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 600px) { .give-grid > .give-card:last-child { grid-column: auto; } }
