@@ -36,7 +36,7 @@ Boards are hand-assembled in Tennessee, USA using components sourced exclusively
 from authorized distributors (Digi-Key, Mouser, or manufacturer direct).
 Ships to United States only. Boards are not conformal coated.
 
-## Products — SpaceCommsKit Explorer
+## Products — SpaceCommsKit Explorer (SCK-915, coming soon; planned prices)
 
 - Single Board: $500 USD — one SCK-915 radio board with antenna, bootloader flashed
 - Ground Station: $750 USD — board + custom 3D printed stand + power switch + 5V 3A adapter
