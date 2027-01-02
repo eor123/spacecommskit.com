@@ -129,7 +129,7 @@
 <li><a href="#60-build-and-flash-reference">6.0 Build and Flash Reference</a></li>
 <li><a href="#70-hard-won-lessons">7.0 Hard-Won Lessons</a></li></ul></div>
 <h1 id="spacecommskit-sck-915-developer-guide">SpaceCommsKit SCK-915 Developer Guide</h1>
-<p><strong>Version 2.0 — May 2026</strong>
+<p><strong>Version 2.1 — January 2027</strong>
 <strong>SpaceCommsKit — https://spacecommskit.com/docs</strong></p>
 <blockquote>
 <p>This document covers the full SCK-915 development stack — from the
@@ -409,35 +409,11 @@ that is difficult to trace. This is not optional — it is required.</p>
 <td>Pin 6 (HGM)</td>
 <td>High gain mode</td>
 <td>P2.0</td>
-<td>Software via <code>_rf_high_gain</code></td>
+<td>Driven HIGH by <code>board_pre_tx()</code> before every TX</td>
 </tr>
 </tbody>
 </table>
-<p><strong>HGM power modes:</strong></p>
-<table>
-<thead>
-<tr>
-<th><code>_rf_high_gain</code></th>
-<th>HGM State</th>
-<th>Total Output Power</th>
-<th>Use Case</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>0</td>
-<td>LOW</td>
-<td>~+10 dBm</td>
-<td>Bench / indoor testing</td>
-</tr>
-<tr>
-<td>1</td>
-<td>HIGH</td>
-<td>~+27 dBm</td>
-<td>Field / HAB / LEO mission</td>
-</tr>
-</tbody>
-</table>
+<p><strong>HGM (high gain mode):</strong> always on. Since August 2026, <code>board_pre_tx()</code> in <code>board.h</code> drives P2.0 HIGH before every transmission. <code>board_init()</code> sets P2.0 as an output and starts it LOW at boot; it goes HIGH on the first transmit. The old per-build HGM setting (<code>_rf_high_gain</code>, derived from <code>RF_PA_CONFIG</code>) is retired: it is left commented out in <code>board.c</code> for reference and is no longer read anywhere. See the HGM history note in <code>board.h</code> for why.</p>
 <p>GDO pins are configured using inverted power-down signals so the CC1190
 enable lines go HIGH automatically when the corresponding stage is active.
 The firmware never manually toggles PA_EN or LNA_EN — the CC1110 radio
@@ -521,6 +497,7 @@ with a 27MHz crystal.</p>
 </table>
 <p>The ground station patches <code>RF_PA_CONFIG</code> automatically when flashing
 bench or field firmware.</p>
+<p>HGM no longer changes with this setting: the CC1190 always runs in high gain mode (see 2.2), so <code>RF_PA_CONFIG</code> only sets the CC1110's own drive level.</p>
 <blockquote class="crit">
 <p><strong>Critical:</strong> There must be exactly <strong>one</strong> <code>#define RF_PA_CONFIG</code> line
 in <code>board.h</code>. The ground station patching tool searches for this exact

@@ -107,7 +107,7 @@
 <div class="cover">
   <h1>SCK-915 Explorer Kit</h1>
   <div class="subtitle">Developer Guide</div>
-  <div class="meta">Version 2.0 &nbsp;|&nbsp; May 2026 &nbsp;|&nbsp; SCK-915 Explorer Kit Documentation</div>
+  <div class="meta">Version 2.1 &nbsp;|&nbsp; January 2027 &nbsp;|&nbsp; SCK-915 Explorer Kit Documentation</div>
 </div>
 
 <div class="layout">
@@ -271,15 +271,10 @@ SCK-PBL-1 Payload Board (Raspberry Pi Pico)
   <tr><th>CC1190 Pin</th><th>Signal</th><th>CC1110 Pin</th><th>Control Method</th></tr>
   <tr><td>Pin 8 (PA_EN)</td><td>PA enable</td><td>P1.6 (GDO1)</td><td>Automatic via IOCFG1</td></tr>
   <tr><td>Pin 7 (LNA_EN)</td><td>LNA enable</td><td>P1.7 (GDO2)</td><td>Automatic via IOCFG2</td></tr>
-  <tr><td>Pin 6 (HGM)</td><td>High gain mode</td><td>P2.0</td><td>Software via <code>_rf_high_gain</code></td></tr>
+  <tr><td>Pin 6 (HGM)</td><td>High gain mode</td><td>P2.0</td><td>Driven HIGH by <code>board_pre_tx()</code> before every TX</td></tr>
 </table>
 
-<h4>HGM power modes</h4>
-<table>
-  <tr><th><code>_rf_high_gain</code></th><th>HGM State</th><th>Total Output Power</th><th>Use Case</th></tr>
-  <tr><td>0</td><td>LOW</td><td>~+10 dBm</td><td>Bench / indoor testing</td></tr>
-  <tr><td>1</td><td>HIGH</td><td>~+27 dBm</td><td>Field / HAB / LEO mission</td></tr>
-</table>
+<p><strong>HGM (high gain mode):</strong> always on. Since August 2026, <code>board_pre_tx()</code> in <code>board.h</code> drives P2.0 HIGH before every transmission. <code>board_init()</code> sets P2.0 as an output and starts it LOW at boot; it goes HIGH on the first transmit. The old per-build HGM setting (<code>_rf_high_gain</code>, derived from <code>RF_PA_CONFIG</code>) is retired: it is left commented out in <code>board.c</code> for reference and is no longer read anywhere. See the HGM history note in <code>board.h</code> for why.</p>
 
 <p>GDO pins are configured using inverted power-down signals so the CC1190 enable lines go HIGH automatically when the corresponding stage is active. The firmware never manually toggles PA_EN or LNA_EN — the CC1110 radio hardware manages this through the IOCFG register settings.</p>
 
@@ -319,6 +314,7 @@ RF_FREQ2 = 0x21, RF_FREQ1 = 0xE3, RF_FREQ0 = 0x8D</pre>
   <tr><td><code>0xC2</code></td><td>~10 dBm</td><td>~28 dBm</td><td>Field / HAB / LEO</td></tr>
 </table>
 <p>The ground station patches <code>RF_PA_CONFIG</code> automatically when flashing bench or field firmware.</p>
+<p>HGM no longer changes with this setting: the CC1190 always runs in high gain mode (see 2.2), so <code>RF_PA_CONFIG</code> only sets the CC1110's own drive level.</p>
 
 <div class="critical">
   <strong>Critical</strong>
@@ -786,7 +782,7 @@ mpremote cp sdcard.py :sdcard.py</code></pre>
 </div>
 
 <footer>
-  SCK-915 Explorer Kit Developer Guide &nbsp;|&nbsp; Version 2.0 &nbsp;|&nbsp; Software based on OpenLST (C) 2018 Planet Labs Inc. (GPLv3); SCK-915 RF design by SpaceCommsKit
+  SCK-915 Explorer Kit Developer Guide &nbsp;|&nbsp; Version 2.1 &nbsp;|&nbsp; Software based on OpenLST (C) 2018 Planet Labs Inc. (GPLv3); SCK-915 RF design by SpaceCommsKit
 </footer>
 
 <script data-goatcounter="https://spacecommskit.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
