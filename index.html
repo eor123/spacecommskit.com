@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SpaceCommsKit — Open-Source Radios for CubeSats &amp; Balloons</title>
 <meta name="description" content="Open-source radio boards for high-altitude balloons and CubeSats. The SCK-2400 2.4 GHz CCSDS radio is on pre-order, shipping Feb 2027; SCK-915 coming soon.">
-<meta name="keywords" content="SCK-915, SpaceCommsKit Explorer, OpenLST inspired, CC1110, 915MHz ISM, RF development kit, high altitude balloon, HAB, ground station software, space communications, no license required">
+<meta name="keywords" content="SCK-915, SpaceCommsKit Explorer, CC1110, 915MHz ISM, RF development kit, high altitude balloon, HAB, ground station software, space communications, no license required">
 <meta property="og:title" content="SpaceCommsKit — Open-Source Radios for CubeSats &amp; Balloons">
 <meta property="og:description" content="The SCK-2400 2.4 GHz CCSDS radio, with encrypted links and fail-safe OTA updates, is on pre-order. Open-source firmware and ground station. Hand-assembled in Tennessee.">
 <meta property="og:url" content="https://www.spacecommskit.com">
@@ -316,7 +316,7 @@
     <div class="grid-3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:24px;">
       <div class="card"><h3>SCK-915 · CC1110</h3><p>A fully programmable TI CC1110 platform at 915 MHz. Rewrite the radio firmware, protocol and commands to fit your application.</p></div>
       <div class="card"><h3>SCK-2400 / SCK-2400-M · CC2652P</h3><p>A fully programmable TI CC2652P platform at 2.4 GHz with +20 dBm TX. Develop on the board, then embed the module in your own design.</p></div>
-      <div class="card"><h3>Open source jumpstart</h3><p>Firmware, Pico payload code and the SCK Ground Station are open source (GPLv3). They're a working example and dev path for your integration. Hardware designs are proprietary.</p></div>
+      <div class="card"><h3>Open source jumpstart</h3><p>Firmware, Pico payload code and the SCK Ground Station are open source (GPLv3). They're a working example and dev path for your integration. Our own hardware designs are not published.</p></div>
     </div>
   </div>
 </section>
@@ -595,7 +595,7 @@
 
   <div style="max-width:860px;margin:48px auto 0;">
     <h3 style="text-align:center;margin-bottom:8px;">What $500 Gets You vs. Building From the OpenLST Files</h3>
-    <p class="text-muted text-center" style="margin-bottom:20px;">The original OpenLST design files are public, so you could build an OpenLST radio yourself (the SCK-915 itself is a proprietary SpaceCommsKit design). Here's what the kit saves you.</p>
+    <p class="text-muted text-center" style="margin-bottom:20px;">The original OpenLST design files are public, so you could build an OpenLST radio yourself (the SCK-915 adds our own 915 MHz RF design on top). Here's what the kit saves you.</p>
     <table class="spec-table compare-table">
       <tr><th>Step</th><th>SCK-915 Kit</th><th>DIY from OpenLST</th></tr>
       <tr><td>Board fab &amp; assembly</td><td>✓ Hand-assembled &amp; tested in Tennessee</td><td>Order PCBs, source parts, assemble RF board yourself</td></tr>
@@ -653,10 +653,10 @@
         </table>
       </div>
       <div class="card card-dark">
-        <div class="mono" style="color:var(--cyan);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;">Open Source Software · Proprietary Hardware</div>
+        <div class="mono" style="color:var(--cyan);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;">Open Source Software · Hand-Built Hardware</div>
         <p style="font-size:13px;color:var(--text-inv);line-height:1.7;">
           Firmware, ground station application, and Pico pipeline are fully open source on GitHub (GPLv3).
-          The SCK-915 hardware design is proprietary SpaceCommsKit IP.
+          The SCK-915 is built on the OpenLST reference design from Planet Labs (GPLv3); the RF front end and 915 MHz configuration are SpaceCommsKit's own design.
         </p>
         <a href="https://github.com/eor123/spacecommskit" target="_blank"
            class="btn btn-outline btn-sm" style="margin-top:12px;">View on GitHub →</a>
@@ -1106,7 +1106,7 @@
       <div class="nav-logo" style="color:#fff;margin-bottom:0;"><img src="images/brand/sck-mark-white.svg" class="nav-mark" alt="" width="54" height="26">
         SpaceComms<span style="color:var(--cyan);">Kit</span>
       </div>
-      <p>OpenLST inspired. SCK-915 evolved. Open-source software, proprietary hand-assembled hardware. Tennessee, USA.</p>
+      <p>OpenLST inspired. SCK-915 evolved. Open-source software, hand-assembled hardware. Tennessee, USA.</p>
     </div>
     <div class="footer-col">
       <h4>Product</h4>

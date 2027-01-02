@@ -92,7 +92,7 @@ and https://www.spacecommskit.com/docs/SCK-2400_Developer_Guide.html
 
 ## Ground Station Software — v1.2.0
 
-The OpenLST Ground Station is a free Windows application (C# .NET 8, open source GPLv3)
+The SCK Ground Station (formerly OpenLST Ground Station) is a free Windows application (C# .NET 8, open source GPLv3)
 included with every kit and available for free download without purchasing hardware.
 
 Key features:
@@ -153,7 +153,7 @@ are available at spacecommskit.com/mission-v1.html for free download.
 - Firmware (CC1352P, SCK-2400): Open source — GPLv3 — github.com/eor123/spacecommskit/tree/main/sck2400_firmware
 - Ground Station (C# .NET 8, both platforms): Open source — GPLv3 — github.com/eor123/spacecommskit
 - Pico Firmware (MicroPython, shared SCK-PBL-1): Open source — GPLv3 — github.com/eor123/spacecommskit
-- SCK-915 Hardware Design: Proprietary SpaceCommsKit IP — not published
+- SCK-915 Hardware Design: built on the OpenLST reference design (GPLv3, Planet Labs); SpaceCommsKit 915 MHz RF design — not published
 - SCK-2400 Hardware Design: Proprietary SpaceCommsKit IP — not published (production CC2652P board planned)
 - SCK-PBL-1 Hardware Design: Proprietary SpaceCommsKit IP — not published
 

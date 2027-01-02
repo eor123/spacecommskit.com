@@ -196,7 +196,7 @@ SCK-PBL-1 Payload Board (Raspberry Pi Pico)
     ├── GPS NEO-6M       (UART1)
     └── BMP581 Altimeter (I2C1)</pre>
 
-<p>The ground unit RF board relays packets transparently between the ground station and the remote unit. Only the remote unit requires the custom <code>PICO_MSG</code> handler in <code>board.c</code>. This mirrors the original OpenLST Explorer Kit architecture where Board 0001 was the transparent relay and Board 0004 ran the custom firmware.</p>
+<p>The ground unit RF board relays packets transparently between the ground station and the remote unit. Only the remote unit requires the custom <code>PICO_MSG</code> handler in <code>board.c</code>. This mirrors our original OpenLST-based prototype where Board 0001 was the transparent relay and Board 0004 ran the custom firmware.</p>
 
 <h3 id="hardware-variants">1.2 Hardware Variants</h3>
 <table>
@@ -759,7 +759,7 @@ mpremote cp sdcard.py :sdcard.py</code></pre>
 
 <!-- HARD-WON LESSONS -->
 <h2 id="lessons">7.0 Hard-Won Lessons</h2>
-<p>These lessons were accumulated during development of the SCK-915 system starting from the OpenLST Explorer Kit prototype. Each one cost real debugging time. Read them before starting any firmware work.</p>
+<p>These lessons were accumulated during development of the SCK-915 system starting from our first OpenLST-based prototype. Each one cost real debugging time. Read them before starting any firmware work.</p>
 <table>
   <tr><th>#</th><th>Lesson</th><th>Impact</th></tr>
   <tr><td>L1</td><td>UART1 is the ground station interface — use UART0 for Pico</td><td>Critical</td></tr>
@@ -786,7 +786,7 @@ mpremote cp sdcard.py :sdcard.py</code></pre>
 </div>
 
 <footer>
-  SCK-915 Explorer Kit Developer Guide &nbsp;|&nbsp; Version 2.0 &nbsp;|&nbsp; Software based on OpenLST (C) 2018 Planet Labs Inc. (GPLv3); SCK-915 hardware is proprietary
+  SCK-915 Explorer Kit Developer Guide &nbsp;|&nbsp; Version 2.0 &nbsp;|&nbsp; Software based on OpenLST (C) 2018 Planet Labs Inc. (GPLv3); SCK-915 RF design by SpaceCommsKit
 </footer>
 
 <script data-goatcounter="https://spacecommskit.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
